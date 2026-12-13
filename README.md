@@ -1,8 +1,8 @@
 # The Cat Is Innocent
 
-![make.fun](https://make.fun/badge/u-ikancesi-one-image-the-cat-is-innocent-12088b7c.svg)
-![rank](https://make.fun/badge/u-ikancesi-one-image-the-cat-is-innocent-12088b7c/rizalarkana77/u-ikancesi-one-image-the-cat-is-innocent-12088b7c/rank.svg)
-![reward](https://make.fun/badge/u-ikancesi-one-image-the-cat-is-innocent-12088b7c/rizalarkana77/u-ikancesi-one-image-the-cat-is-innocent-12088b7c/reward.svg)
+[![make.fun](https://make.fun/badge/u-ikancesi-one-image-the-cat-is-innocent-12088b7c.svg)](https://make.fun/bounty/u-ikancesi-one-image-the-cat-is-innocent-12088b7c)
+[![rank](https://make.fun/badge/u-ikancesi-one-image-the-cat-is-innocent-12088b7c/rizalarkana77/u-ikancesi-one-image-the-cat-is-innocent-12088b7c/rank.svg)](https://make.fun/bounty/u-ikancesi-one-image-the-cat-is-innocent-12088b7c)
+[![reward](https://make.fun/badge/u-ikancesi-one-image-the-cat-is-innocent-12088b7c/rizalarkana77/u-ikancesi-one-image-the-cat-is-innocent-12088b7c/reward.svg)](https://make.fun/bounty/u-ikancesi-one-image-the-cat-is-innocent-12088b7c)
 
 Entry for the make.fun competition "One Image: The Cat Is Innocent".
 
